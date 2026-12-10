@@ -1,168 +1,115 @@
-::: {align="center"}
-# Hey, I'm Arun Karthickeyan E 👋
+<!-- Animated header -->
+<div align="center">
 
-### Passionate Web Developer · UI/UX Designer · Full-Stack Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Arun%20Karthickeyan%20E&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20UI%2FUX%20Designer%20%C2%B7%20Full-Stack%20Developer&descSize=16&descAlignY=58" alt="header" />
 
-Building responsive, user-friendly digital experiences with a blend of
-clean code and thoughtful design.
+<!-- Typing animation -->
+<a href="https://github.com/ArunkarthickeyanE">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+responsive+web+experiences;MERN+Stack+Learner+%F0%9F%9A%80;Design+with+purpose.+Build+with+passion." alt="Typing animation" />
+</a>
 
-[![Portfolio](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArunkarthickeyanE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arunkarthickeyan)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunkarthickeyaneak@gmail.com)
-:::
+<br/>
 
-------------------------------------------------------------------------
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArunkarthickeyanE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arunkarthickeyan)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunkarthickeyaneak@gmail.com)
 
-## ✦ About Me
+</div>
 
--   🎓 Third-year **B.E. Computer Science and Engineering** student at
-    Mahendra Engineering College.
--   💻 Interested in building modern, responsive web applications and
-    full-stack solutions.
--   🎨 Passionate about **UI/UX design**, visual storytelling, and
-    intuitive user experiences.
--   🚀 Exploring the MERN stack and strengthening my software
-    development skills through projects.
--   🤝 Enjoy creative problem-solving, teamwork, and turning ideas into
-    practical products.
+---
 
-------------------------------------------------------------------------
+## 👨‍💻 About Me
 
-## ⚡ Tech Stack & Tools
+- 🎓 Third-year **B.E. Computer Science and Engineering** student at Mahendra Engineering College
+- 💻 Building modern, responsive web applications and full-stack solutions
+- 🎨 Passionate about **UI/UX design** and intuitive user experiences
+- 🚀 Currently strengthening my **MERN stack** skills through hands-on projects
 
-### Frontend
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+## ⚡ Tech Stack
 
-### Backend & Database
+<div align="center">
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST
-API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,c,java,python,git&perline=12" alt="Tech stack" />
 
-### Programming & Tools
+</div>
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python_Basics-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-------------------------------------------------------------------------
+---
 
 ## 🚀 Featured Projects
 
-```{=html}
 <table>
-```
-```{=html}
 <tr>
-```
-```{=html}
 <td width="50%" valign="top">
-```
+
 ### 🧩 Online Complaint Registration System
+A MERN-stack platform where users submit complaints, track progress, and chat with support agents.
 
-A MERN-stack complaint management platform where users can submit
-complaints, track progress, and communicate with support agents.
+- Role-based access with JWT authentication
+- Complaint tracking and status management
+- Real-time chat and notifications
 
-**Highlights** - Role-based access and JWT authentication - Complaint
-tracking and status management - Real-time chat and notifications - REST
-API integration
+`React` `Node.js` `Express` `MongoDB`
 
-**Built with:** React · Node.js · Express · MongoDB
-
-```{=html}
 </td>
-```
-```{=html}
 <td width="50%" valign="top">
-```
+
 ### 🔄 SkillSwap Platform
+A skill-sharing platform to discover learning opportunities and connect through skill-exchange requests.
 
-A skill-sharing platform that helps users discover learning
-opportunities and connect with others through skill-exchange requests.
+- User authentication
+- Skill discovery and matching
+- Swap requests and notifications
 
-**Highlights** - User authentication - Skill discovery and matching -
-Swap request management - Notifications
+`HTML` `CSS` `JavaScript` `Node.js` `Express` `MySQL`
 
-**Built with:** HTML · CSS · JavaScript · Node.js · Express · MySQL
-
-```{=html}
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 </table>
-```
 
-------------------------------------------------------------------------
+---
 
-## 🏆 Achievements & Recognition
+## 🏆 Achievements
 
--   🥈 **2nd Prize** --- BIT Hackathon 2025, Bannari Amman Institute of
-    Technology.
--   🥈 **2nd Prize** --- WANO FEST 2026 (UI/UX), Sri Sai Ranganathan
-    College of Engineering.
--   🎨 **Participant** --- VIZORA '26 (UI/UX), Mahendra Engineering
-    College.
--   💡 **Participant** --- AI Hackathon, TCS iON.
+- 🥈 **2nd Prize**: BIT Hackathon 2025, Bannari Amman Institute of Technology
+- 🥈 **2nd Prize**: WANO FEST 2026 (UI/UX), Sri Sai Ranganathan College of Engineering
+- 💡 **Participant**: AI Hackathon, TCS iON
 
-------------------------------------------------------------------------
+---
 
-## 💼 Internship Experience
+## 💼 Experience
 
-**Full Stack Development (MERN) Virtual Internship**\
-SmartBridge Educational Services · Through MySkillWallet\
-*July 06 -- August 06, 2026*
+**Full Stack Development (MERN) Virtual Internship**
+SmartBridge Educational Services · MySkillWallet · *Jul 06 – Aug 06, 2026*
 
--   Practised frontend development, backend programming, and database
-    management.
--   Worked with MongoDB, Express.js, React.js, and Node.js.
--   Learned REST API development, authentication, and frontend-backend
-    integration.
--   Applied concepts through practical exercises and mentor-guided
-    project work.
+Worked with MongoDB, Express.js, React.js, and Node.js; built REST APIs, authentication, and frontend-backend integration through mentor-guided projects.
 
-------------------------------------------------------------------------
+---
 
-## 📜 Certifications & Learning
+## 📜 Certifications
 
--   Programming in C --- Infosys Springboard
--   Basics of Python --- Infosys Springboard
--   React JS --- Scaler
--   Java Programming --- NPTEL
--   Data Analytics Essentials --- Cisco
--   Internet of Things --- NPTEL
+`Programming in C` (Infosys Springboard) · `Basics of Python` (Infosys Springboard) · `React JS` (Scaler) · `Java Programming` (NPTEL) · `Data Analytics Essentials` (Cisco) · `Internet of Things` (NPTEL)
 
-------------------------------------------------------------------------
+---
 
-## 📊 GitHub Overview
+## 📊 GitHub Stats
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArunkarthickeyanE&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="Arun's GitHub stats" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunkarthickeyanE&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />`{=html}
+<div align="center">
 
-`<img src="https://streak-stats.demolab.com?user=ArunkarthickeyanE&theme=tokyonight&hide_border=true" alt="GitHub streak" />`{=html}
-:::
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArunkarthickeyanE&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunkarthickeyanE&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 
-------------------------------------------------------------------------
+<img src="https://streak-stats.demolab.com?user=ArunkarthickeyanE&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-## 🤝 Let's Connect
+</div>
 
-I'm always interested in connecting with developers, designers, and
-people building meaningful things. Feel free to reach out!
+---
 
-::: {align="center"}
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arun_Karthickeyan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/arunkarthickeyan)
-[![Email](https://img.shields.io/badge/Gmail-Get_in_touch-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:arunkarthickeyaneak@gmail.com)
+<div align="center">
 
-**"Design with purpose. Build with passion. Keep learning."**
-:::
+### 🤝 Let's connect. I'm always happy to talk with developers, designers, and builders.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
+
+</div>
