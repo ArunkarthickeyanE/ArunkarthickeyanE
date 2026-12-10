@@ -97,10 +97,16 @@ Worked with MongoDB, Express.js, React.js, and Node.js; built REST APIs, authent
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArunkarthickeyanE&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunkarthickeyanE&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=ArunkarthickeyanE&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/58a6ff/ArunkarthickeyanE" alt="Contribution graph" width="90%" />
+
+<br/>
+
+![Followers](https://img.shields.io/github/followers/ArunkarthickeyanE?style=for-the-badge&logo=github&color=203a43)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/ArunkarthickeyanE&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=2c5364)
 
 </div>
 
